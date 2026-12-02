@@ -1,0 +1,27 @@
+Recursos gráficos gratuitos usados en GTA Bogotá (proyecto personal, local)
+
+- Texturas y cielo HDRI: Poly Haven (polyhaven.com), licencia CC0.
+  red_brick_03, brick_wall_10, white_stucco, concrete_floor_02, clay_roof_tiles_02,
+  asphalt_02, concrete_pavers_02, kloofendal_48d_partly_cloudy_puresky.
+- Vehículos: Kenney Car Kit (kenney.nl), licencia CC0 (ver cars/LICENSE-kenney.txt).
+- Personajes: Quaternius — Ultimate Modular Men / Women (quaternius.com), licencia CC0.
+- Árboles (arce, abedul): Quaternius — Ultimate Stylized Nature, licencia CC0.
+- Texturas adicionales: ambientCG (ambientcg.com), licencia CC0: Bricks101, Bricks085, PavingStones128, RoofingTiles013A.
+- Mapa: © OpenStreetMap contributors (ODbL). Elevación: AWS Terrain Tiles.
+- Unión de límites al construir el mapa: polygon-clipping (licencia MIT).
+- Efectos de sonido: generados por el juego (Web Audio), originales.
+- Ilustraciones de la portada y las pantallas de carga: hechas por el dueño del proyecto.
+- Música (OpenGameArt.org, licencia CC0): Enchanted Tiki 86 (cynicmusic), Bossa Nova y Funked Up (Joth),
+  Midnight Cruiser, Wednesday Night y Rhythm Factory (Zane Little Music), Jazzy Blues (LushoGames),
+  Raspberry Jam (congusbongus), lofi hip hop, Lofi again y Chill lofi (omfgdude), Since 2 A.M. (TAD).
+- "La Cumbiamba 99.1": cumbia compuesta en vivo por el juego (Web Audio), original.
+- Más vehículos: Kenney Car Kit (taxi, sedan, hatchback, SUV, policía, bomberos), CC0; y Quaternius Cars Bundle
+  (NormalCar1/2, SportsCar/2, SUV, Taxi, Cop; vía poly.pizza/bundle/Cars-Bundle-FE5IWe6OMk), CC0.
+- Mobiliario urbano: Kenney City Kit (Roads) (luminarias, postes, señales, conos), CC0 (ver props/LICENSE-kenney-roads.txt).
+- Motos y buses (CC-BY 3.0, vía poly.pizza; se usan con color por vértice y el motociclista del juego):
+  "Vespa" por Jasmine Roberts (poly.pizza/m/blGLclvvdEM)
+  "Motorcycle, Suzuki SV650" por Paul Spooner (poly.pizza/m/1yfyze7uGxS)
+  "Motorcycle" por jeremy (poly.pizza/m/0lBe-ApqJs4)
+  "Montreal Bus" por Nick Ladd (poly.pizza/m/fFCCghvRImG)
+  "Bus" por Poly by Google (poly.pizza/m/4CPpvEmrMoF)
+  Licencia: https://creativecommons.org/licenses/by/3.0/
